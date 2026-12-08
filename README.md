@@ -1,5 +1,5 @@
-# Program-to-Implement-SJF-Shortest-Job-First-Scheduling-
-# Experiment 2: Shortest Job First (SJF) CPU Scheduling Algorithm
+## Exp1b Program-to-Implement-SJF-Shortest-Job-First-Scheduling-
+
 
 ## Aim
 
